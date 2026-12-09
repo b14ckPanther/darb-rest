@@ -26,7 +26,7 @@ export default async function ContactPage({
       officeDesc: "حيفا، إسرائيل",
       hoursTitle: "ساعات العمل",
       hoursDesc: "24/7",
-      directEmail: "founder@darb.co.il",
+      directEmail: "nouraldenmousa.is@gmail.com",
       directPhone: "+972507147134",
     },
     he: {
@@ -42,7 +42,7 @@ export default async function ContactPage({
       officeDesc: "חיפה, ישראל",
       hoursTitle: "שעות פעילות",
       hoursDesc: "24/7",
-      directEmail: "founder@darb.co.il",
+      directEmail: "nouraldenmousa.is@gmail.com",
       directPhone: "+972507147134",
     },
     en: {
@@ -58,7 +58,7 @@ export default async function ContactPage({
       officeDesc: "Haifa, Israel",
       hoursTitle: "Operating Hours",
       hoursDesc: "24/7",
-      directEmail: "founder@darb.co.il",
+      directEmail: "nouraldenmousa.is@gmail.com",
       directPhone: "+972507147134",
     },
   }[currentLocale];

@@ -12,7 +12,7 @@ import {
 import { LocaleSwitcher } from "./locale-switcher";
 
 const darbInstagram = "https://www.instagram.com/darbco/";
-const darbEmail = "founder@darb.co.il";
+const darbEmail = "nouraldenmousa.is@gmail.com";
 
 const founderProfiles = [
   { href: "https://www.instagram.com/noormosa.97/", key: "founderInstagram", Icon: IconInstagram },
