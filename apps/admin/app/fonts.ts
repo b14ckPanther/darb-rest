@@ -1,26 +1,29 @@
-import { Cairo, Heebo, Ubuntu } from "next/font/google";
+import localFont from "next/font/local";
 
-export const fontCairo = Cairo({
-  subsets: ["arabic", "latin"],
+// Fonts are bundled with the app so the build never fetches from Google Fonts.
+export const fontCairo = localFont({
+  src: [{ path: "./fonts/Cairo.woff2", weight: "200 1000", style: "normal" }],
   variable: "--font-cairo",
-  weight: ["400", "500", "600", "700", "800"],
   display: "swap",
   adjustFontFallback: false,
 });
 
-export const fontHeebo = Heebo({
-  subsets: ["hebrew", "latin"],
+export const fontHeebo = localFont({
+  src: [{ path: "./fonts/Heebo.woff2", weight: "100 900", style: "normal" }],
   variable: "--font-heebo",
-  weight: ["400", "500", "600", "700", "800"],
   display: "swap",
   adjustFontFallback: false,
 });
 
-export const fontUbuntu = Ubuntu({
+export const fontUbuntu = localFont({
+  src: [
+    { path: "./fonts/Ubuntu-Light.woff2", weight: "300", style: "normal" },
+    { path: "./fonts/Ubuntu-Regular.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/Ubuntu-Medium.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/Ubuntu-Bold.woff2", weight: "700", style: "normal" },
+  ],
   fallback: ["Cairo", "Heebo"],
-  subsets: ["latin"],
   variable: "--font-ubuntu",
-  weight: ["300", "400", "500", "700"],
   display: "swap",
   adjustFontFallback: false,
 });
