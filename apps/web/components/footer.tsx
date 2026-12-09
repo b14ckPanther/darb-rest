@@ -14,11 +14,11 @@ import { LocaleSwitcher } from "./locale-switcher";
 const darbInstagram = "https://www.instagram.com/darbco/";
 const darbEmail = "nouraldenmousa.is@gmail.com";
 
-const founderProfiles = [
-  { href: "https://www.instagram.com/noormosa.97/", key: "founderInstagram", Icon: IconInstagram },
-  { href: "https://github.com/b14ckPanther", key: "founderGithub", Icon: IconGitHub },
-  { href: "https://www.linkedin.com/in/nmprofessor/", key: "founderLinkedin", Icon: IconLinkedIn },
-  { href: "https://portfolio.darb.co.il", key: "founderPortfolio", Icon: IconPortfolio },
+const makerProfiles = [
+  { href: "https://www.instagram.com/noormosa.97/", key: "makerInstagram", Icon: IconInstagram },
+  { href: "https://github.com/b14ckPanther", key: "makerGithub", Icon: IconGitHub },
+  { href: "https://www.linkedin.com/in/nmprofessor/", key: "makerLinkedin", Icon: IconLinkedIn },
+  { href: "https://portfolio.darb.co.il", key: "makerPortfolio", Icon: IconPortfolio },
 ] as const;
 
 export function Footer({ locale }: { locale: SupportedLocale }) {
@@ -116,15 +116,15 @@ export function Footer({ locale }: { locale: SupportedLocale }) {
       </div>
       <div className="rs-shell rs-footer__bottom">
         <p>{dict.web.footerCopyright}</p>
-        <div className="rs-footer__founder">
+        <div className="rs-footer__maker">
           <p className="rs-footer__credit">
             {dict.web.footerCreditLead}{" "}
             <a href="https://portfolio.darb.co.il" rel="author">
               {creditName}
             </a>
           </p>
-          <ul className="rs-footer__profiles" aria-label={dict.web.founderLinks}>
-            {founderProfiles.map(({ href, key, Icon }) => (
+          <ul className="rs-footer__profiles" aria-label={dict.web.makerLinks}>
+            {makerProfiles.map(({ href, key, Icon }) => (
               <li key={href}>
                 <a
                   href={href}

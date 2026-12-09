@@ -1365,7 +1365,7 @@ html[lang="he"] .rs-heading {
   color: var(--rs-gold);
 }
 
-.rs-footer__founder {
+.rs-footer__maker {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
