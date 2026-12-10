@@ -18,7 +18,7 @@ const makerProfiles = [
   { href: "https://www.instagram.com/noormosa.97/", key: "makerInstagram", Icon: IconInstagram },
   { href: "https://github.com/b14ckPanther", key: "makerGithub", Icon: IconGitHub },
   { href: "https://www.linkedin.com/in/nmprofessor/", key: "makerLinkedin", Icon: IconLinkedIn },
-  { href: "https://portfolio.darb.co.il", key: "makerPortfolio", Icon: IconPortfolio },
+  { href: "https://zangeel.dev", key: "makerPortfolio", Icon: IconPortfolio },
 ] as const;
 
 export function Footer({ locale }: { locale: SupportedLocale }) {
@@ -119,7 +119,7 @@ export function Footer({ locale }: { locale: SupportedLocale }) {
         <div className="rs-footer__maker">
           <p className="rs-footer__credit">
             {dict.web.footerCreditLead}{" "}
-            <a href="https://portfolio.darb.co.il" rel="author">
+            <a href="https://zangeel.dev" rel="author">
               {creditName}
             </a>
           </p>
